@@ -21,7 +21,8 @@ public class Projectile : MonoBehaviour
 
     private void OnTriggerEnter(Collider collision)
     {
-        Debug.Log("bonk");
+        Debug.Log("bonk: " + LayerMask.LayerToName(collision.gameObject.layer));
+        
         if (collision.CompareTag("Enemy"))
         {
             Debug.Log("taken Damage");

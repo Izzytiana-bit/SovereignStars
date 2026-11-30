@@ -120,6 +120,9 @@ PrefabInstance:
     - {fileID: 730796447404504135, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
     - {fileID: 5155801199239536832, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
     - {fileID: 7159578851965221157, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
+    - {fileID: 6435801355930608787, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
+    - {fileID: 476326004889743465, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
+    - {fileID: 1978504756383210968, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}

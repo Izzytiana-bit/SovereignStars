@@ -11,6 +11,7 @@ public class Aiming : MonoBehaviour
     private Vector3 directionTarget;
 
     public Camera mainCamera;
+    public LayerMask mask;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -36,7 +37,7 @@ public class Aiming : MonoBehaviour
         Ray ray = mainCamera.ScreenPointToRay(Input.mousePosition);
         RaycastHit hit;
 
-        if(Physics.Raycast(ray, out hit))
+        if(Physics.Raycast(ray, out hit, 9999999f,mask))
         {
             mouse = hit.point;
         }

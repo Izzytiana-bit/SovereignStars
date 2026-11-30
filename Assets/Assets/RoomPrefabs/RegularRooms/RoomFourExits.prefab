@@ -613,9 +613,9 @@ GameObject:
   - component: {fileID: 7479532390332001629}
   - component: {fileID: 7246751431097334390}
   - component: {fileID: 8591191342718777691}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Collision
-  m_TagString: Untagged
+  m_TagString: BULLET NOT COLLIDE
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

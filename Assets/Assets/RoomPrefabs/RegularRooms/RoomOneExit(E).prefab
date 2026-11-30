@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RoomOneExit(E)
       objectReference: {fileID: 0}
+    - target: {fileID: 4391858993371506169, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5005372289474900402, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
       propertyPath: exits.Array.size
       value: 1
@@ -42,7 +46,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6147096984122328900, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7118334910085140531, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
       propertyPath: m_LocalScale.x
@@ -100,6 +104,9 @@ PrefabInstance:
     - {fileID: 7896737940344010251, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
     - {fileID: 5763542079315269146, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
     - {fileID: 5155801199239536832, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
+    - {fileID: 2098617079867364814, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
+    - {fileID: 476326004889743465, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
+    - {fileID: 1978504756383210968, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4f3aff45a8d0d854d8a038d3c3ed478f, type: 3}

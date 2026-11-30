@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 4752565075996472227}
   - component: {fileID: 8818153382866835805}
   - component: {fileID: 2141668335977429886}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Main Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
@@ -180,7 +180,7 @@ GameObject:
   m_Component:
   - component: {fileID: 9064727308091495913}
   - component: {fileID: 5201210299868140860}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Aim
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -217,6 +217,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Aiming
   rotationSpeed: 3
   mainCamera: {fileID: 0}
+  mask:
+    serializedVersion: 2
+    m_Bits: 8
 --- !u!1 &5819785184079727038
 GameObject:
   m_ObjectHideFlags: 0
@@ -231,7 +234,7 @@ GameObject:
   - component: {fileID: 4320593224734301482}
   - component: {fileID: 4105462653989569712}
   - component: {fileID: 2921815791460056753}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -359,7 +362,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2081279272341143963}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlayerHolder
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -395,7 +398,7 @@ GameObject:
   - component: {fileID: 6377221629013976938}
   - component: {fileID: 5268073439732177324}
   - component: {fileID: 1313146634213713266}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: CinemachineCamera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -489,7 +492,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6281098296008815630}
   - component: {fileID: 3603285658142509388}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Square
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -580,7 +583,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7794329584378034809}
   - component: {fileID: 4230011259935948332}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Triangle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
