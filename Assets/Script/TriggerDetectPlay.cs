@@ -44,4 +44,9 @@ public class TriggerDetectPlay : MonoBehaviour
         SceneManager.LoadScene("RoomGenTest");
     }
 
+    public void MainMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
+    }
+
 }
